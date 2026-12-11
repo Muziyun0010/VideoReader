@@ -1,0 +1,9 @@
+.video-cache/
+.bilibili-profile/
+.bilibili-actions/
+video_reader.local.json
+models/
+__pycache__/
+.venv/
+.repair-wheels/
+*.pyc

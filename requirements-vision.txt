@@ -1,0 +1,5 @@
+# Optional visual perception backends, tested together.
+# In an existing environment, install missing packages only. Use a single OpenCV distribution.
+rapidocr==3.10.1
+scenedetect-headless==0.7.4
+onnxruntime>=1.17
